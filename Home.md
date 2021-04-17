@@ -1,4 +1,3 @@
 Каталог ссылок на программы
-
-### [Linux](https://github.com/heereen/heereen/wiki/)
-[Утилиты](https://github.com/heereen/heereen/wiki/Utilities)
+### [Дистрибутивы Linux](https://github.com/heereen/heereen/wiki/Linux)
+### [Утилиты](https://github.com/heereen/heereen/wiki/Utilities)
