@@ -6,4 +6,6 @@
 ### [Браузеры](https://github.com/heereen/heereen/wiki/Browsers)
 ### [Утилиты](https://github.com/heereen/heereen/wiki/Utilities)
 ### [Плееры](https://github.com/heereen/heereen/wiki/Players)
+### [Мессенджеры](https://github.com/heereen/heereen/wiki/Messengers)
+### [Удаленное управление](https://github.com/heereen/heereen/wiki/Remote-Control)
 ### [Дистрибутивы Linux](https://github.com/heereen/heereen/wiki/Linux)
