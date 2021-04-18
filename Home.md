@@ -11,4 +11,5 @@
 ### [Плееры](https://github.com/heereen/heereen/wiki/Players)
 ### [Мессенджеры](https://github.com/heereen/heereen/wiki/Messengers)
 ### [Удаленное управление](https://github.com/heereen/heereen/wiki/Remote-Control)
+### [Интересные ресурсы](https://github.com/heereen/heereen/wiki/Interesting-resources)
 ### [Дистрибутивы Linux](https://github.com/heereen/heereen/wiki/Linux)
