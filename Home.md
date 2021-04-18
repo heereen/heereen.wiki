@@ -1,6 +1,6 @@
 # Каталог ссылок на программы<br>
 <p align="center">
-  <img src="https://github.com/heereen/heereen/blob/main/Logo.jpg">
+  <img src="https://github.com/heereen/heereen/blob/main/github-microsoft.png">
 </p>
 
 ### [Браузеры](https://github.com/heereen/heereen/wiki/Browsers)
