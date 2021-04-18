@@ -1,5 +1,5 @@
 Каталог ссылок на программы<br>
-<centre>![](https://github.com/heereen/heereen/blob/main/Linux-logo.png)</center>
+<align=center>![](https://github.com/heereen/heereen/blob/main/Linux-logo.png)</align>
 ### [Браузеры](https://github.com/heereen/heereen/wiki/Browsers)
 ### [Утилиты](https://github.com/heereen/heereen/wiki/Utilities)
 ### [Плееры](https://github.com/heereen/heereen/wiki/Players)
