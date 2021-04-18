@@ -1,4 +1,4 @@
-Каталог ссылок на программы
+Каталог ссылок на программы<br>
 ![](https://github.com/heereen/heereen/blob/main/Linux-logo.png)
 ### [Браузеры](https://github.com/heereen/heereen/wiki/Browsers)
 ### [Утилиты](https://github.com/heereen/heereen/wiki/Utilities)
