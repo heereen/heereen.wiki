@@ -11,3 +11,5 @@
 ## Новости
 * [IXBT](https://www.ixbt.com/) - IXBT новости
 * [3DNews](https://3dnews.ru/) - 3dnews
+## Обои
+* [Goodfon](https://www.goodfon.ru/) - Обои
