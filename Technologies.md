@@ -17,6 +17,7 @@
 <a href="https://www.docker.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/docker.png"></a>
 <a href="https://rancher.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/rancher.png"></a>
 <a href="https://www.linux-kvm.org/page/Main_Page"><img src="https://github.com/heereen/heereen/blob/main/PIC/kvm.png"></a>
+<a href="https://www.vmware.com/ru.html"><img src="https://github.com/heereen/heereen/blob/main/PIC/vmware.png"></a>
 <br>
 <br>
 <b>Хостинг:</b>
