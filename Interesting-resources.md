@@ -2,16 +2,10 @@
 
 ## Магазины
 <a href="https://www.dns-shop.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/int_res/dns.jpg"></a>
-<br>
 <a href="https://www.nix.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/int_res/nix.png"></a>
-<br>
 <a href="https://www.citilink.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/int_res/citylink.png"></a>
-<br>
-<br>
-
-
-* [Regard](https://www.regard.ru/) - Магазин Регард
-* [Fcenter](https://fcenter.ru/) - Магазин Ф-центр
+<a href="https://www.regard.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/int_res/regard.png"></a>
+<a href="https://fcenter.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/int_res/fcentre.png"></a>
 ## Поиск информации
 * [DuckDuckGo](https://duckduckgo.com/) - DuckDuckGo поисковик.
 ## Новости
