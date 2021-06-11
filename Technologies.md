@@ -60,5 +60,11 @@
 <a href="https://www.google.ru/drive/"><img src="https://github.com/heereen/heereen/blob/main/PIC/google-cloud.png"></a>
 <a href="https://disk.yandex.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/yandexdisk.png"></a>
 <a href="https://cloud.mail.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/mail-cloud.png"></a>
+<a href="https://ceph.io/"><img src="https://github.com/heereen/heereen/blob/main/PIC/ceph.png"></a>
 <br>
 <br>
+<b>VPN:</b>
+<br>
+<br>
+<a href="https://www.wireguard.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/wireguard.png"></a>
+<a href="https://openvpn.net/"><img src="https://github.com/heereen/heereen/blob/main/PIC/openvpn.png"></a>
