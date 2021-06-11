@@ -68,3 +68,6 @@
 <br>
 <a href="https://www.wireguard.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/wireguard.png"></a>
 <a href="https://openvpn.net/"><img src="https://github.com/heereen/heereen/blob/main/PIC/openvpn.png"></a>
+<a href="https://rus.privateinternetaccess.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/piavpn.png"></a>
+<a href="https://nordvpn.com/ru/vpn-site/"><img src="https://github.com/heereen/heereen/blob/main/PIC/nordvpn.png"></a>
+<a href="https://protonvpn.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/protonvpn.png"></a>
