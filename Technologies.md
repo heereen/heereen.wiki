@@ -1,5 +1,12 @@
 ### Технологии
 <br>
+<b>Хостинг:</b>
+<br>
+<br>
+<a href="https://www.digitalocean.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/digitalocean.png"></a>
+<a href="https://aws.amazon.com/ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/aws.png"></a>
+<br>
+<br>
 <b>Виртуализация и контейнеры:</b><br>
 <a href="https://www.microsoft.com/ru-ru/evalcenter/evaluate-hyper-v-server-2019"><img src="https://github.com/heereen/heereen/blob/main/PIC/mshyper-v.png"></a>
 <a href="https://www.proxmox.com/en/"><img src="https://github.com/heereen/heereen/blob/main/PIC/proxmox.png"></a>
@@ -8,6 +15,7 @@
 <a href="https://rancher.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/rancher.png"></a>
 <a href="https://www.linux-kvm.org/page/Main_Page"><img src="https://github.com/heereen/heereen/blob/main/PIC/kvm.png"></a>
 <a href="https://www.vmware.com/ru.html"><img src="https://github.com/heereen/heereen/blob/main/PIC/vmware.png"></a>
+<a href="https://www.virtualbox.org/"><img src="https://github.com/heereen/heereen/blob/main/PIC/virtualbox.png"></a>
 <br>
 <br>
 <b>Мониторинг и управление:</b>
@@ -16,13 +24,6 @@
 <a href="https://prometheus.io/"><img src="https://github.com/heereen/heereen/blob/main/PIC/prometheus.png"></a>
 <a href="https://www.zabbix.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/zabbix.png"></a>
 <a href="https://www.ansible.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/ansible.png"></a>
-<br>
-<br>
-<b>Хостинг:</b>
-<br>
-<br>
-<a href="https://www.digitalocean.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/digitalocean.png"></a>
-<a href="https://aws.amazon.com/ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/aws.png"></a>
 <br>
 <br>
 <b>Блокировка рекламы:</b>
