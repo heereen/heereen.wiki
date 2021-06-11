@@ -1,10 +1,22 @@
 ### Технологии
 <br>
-<b>Мониторинг:</b>
+<b>Мониторинг и управление:</b>
 <br>
 <a href="https://grafana.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/grafana.png"></a>
 <a href="https://prometheus.io/"><img src="https://github.com/heereen/heereen/blob/main/PIC/prometheus.png"></a>
 <a href="https://www.zabbix.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/zabbix.png"></a>
+<a href="https://www.ansible.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/ansible.png"></a>
+<br>
+<br>
+<b>Виртуализация и контейнеры:</b>
+<br>
+<br>
+<a href="https://www.microsoft.com/ru-ru/evalcenter/evaluate-hyper-v-server-2019"><img src="https://github.com/heereen/heereen/blob/main/PIC/mshyper-v.png"></a>
+<a href="https://www.proxmox.com/en/"><img src="https://github.com/heereen/heereen/blob/main/PIC/proxmox.png"></a>
+<a href="https://kubernetes.io/ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/kubernetes.png"></a>
+<a href="https://www.docker.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/docker.png"></a>
+<a href="https://rancher.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/rancher.png"></a>
+<a href="https://www.linux-kvm.org/page/Main_Page"><img src="https://github.com/heereen/heereen/blob/main/PIC/kvm.png"></a>
 <br>
 <br>
 <b>Хостинг:</b>
@@ -20,18 +32,12 @@
 <a href="https://pi-hole.net/"><img src="https://github.com/heereen/heereen/blob/main/PIC/pihole.png"></a>
 <br>
 <br>
-<b>Контейнеры:</b>
-<br>
-<br>
-<a href="https://kubernetes.io/ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/kubernetes.png"></a>
-<a href="https://www.docker.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/docker.png"></a>
-<br>
-<br>
 <b>Базы данных:</b>
 <br>
 <br>
 <a href="https://www.mongodb.com/"><img src="https://github.com/heereen/heereen/blob/main/PIC/mongodb.png"></a>
 <a href="https://mariadb.org/"><img src="https://github.com/heereen/heereen/blob/main/PIC/mariadb.png"></a>
+<a href="https://www.postgresql.org/"><img src="https://github.com/heereen/heereen/blob/main/PIC/postgresql.png"></a>
 <br>
 <br>
 <b>WEB сервера:</b>
