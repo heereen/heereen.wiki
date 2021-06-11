@@ -1,6 +1,4 @@
 ### Linux дистрибутивы
-<ul>
-<li><a href="https://ubuntu.com/download/desktop">Ubuntu</a> - Ubuntu Desktop </li>
-<li><a href="https://getfedora.org/ru/workstation/">Fedora</a> - Fedora Workstation </li>
-<li><a href="https://manjaro.org/download/">Manjaro</a> - Manjaro, все редакции </li>
-</ul>
+<a href="https://manjaro.org/download/"><img src="https://github.com/heereen/heereen/blob/main/PIC/Linux/manjaro.png"></a>
+<a href="https://getfedora.org/"><img src="https://github.com/heereen/heereen/blob/main/PIC/Linux/fedora.png"></a>
+<a href="https://ubuntu.com/download/desktop"><img src="https://github.com/heereen/heereen/blob/main/PIC/Linux/ubuntu.png"></a>
