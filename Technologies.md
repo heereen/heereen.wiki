@@ -53,6 +53,6 @@
 <br>
 <a href="https://www.google.ru/drive/"><img src="https://github.com/heereen/heereen/blob/main/PIC/google-cloud.png"></a>
 <a href="https://disk.yandex.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/yandexdisk.png"></a>
-<a href="https://cloud.mail.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/cloudmail.png"></a>
+<a href="https://cloud.mail.ru/"><img src="https://github.com/heereen/heereen/blob/main/PIC/mail-cloud.png"></a>
 <br>
 <br>
